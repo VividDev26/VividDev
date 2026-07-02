@@ -142,21 +142,29 @@ export default function Chatbot() {
           border: "0.5px solid #D8D6EE",
           overflow: "hidden",
         }}>
-          {/* Header */}
-          <div style={{ background: "#3D2E8F", padding: "14px 18px", display: "flex", alignItems: "center", gap: 10 }}>
-            <div style={{ width: 32, height: 32, borderRadius: "50%", background: "#5B4FCF", display: "flex", alignItems: "center", justifyContent: "center" }}>
-              <svg width="16" height="16" viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <polyline points="3,5 13,18 23,5" stroke="#E8E4FF" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" fill="none" />
-                <polyline points="8,11.5 13,18 18,11.5" stroke="#8B7ED4" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" fill="none" />
-                <circle cx="13" cy="18" r="2" fill="#E8E4FF" />
-              </svg>
-            </div>
-            <div>
-              <p style={{ fontSize: 13, fontWeight: 500, color: "#E8E4FF", margin: 0 }}>Vivid</p>
-              <p style={{ fontSize: 11, color: "#8B7ED4", margin: 0 }}>VividDev AI Assistant</p>
-            </div>
-            <div style={{ marginLeft: "auto", width: 8, height: 8, borderRadius: "50%", background: "#4ADE80" }} />
-          </div>
+        {/* Header */}
+<div style={{ background: "#3D2E8F", padding: "14px 18px", display: "flex", alignItems: "center", gap: 10 }}>
+  <div style={{ width: 32, height: 32, borderRadius: "50%", background: "#5B4FCF", display: "flex", alignItems: "center", justifyContent: "center" }}>
+    <svg width="16" height="16" viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <polyline points="3,5 13,18 23,5" stroke="#E8E4FF" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" fill="none" />
+      <polyline points="8,11.5 13,18 18,11.5" stroke="#8B7ED4" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" fill="none" />
+      <circle cx="13" cy="18" r="2" fill="#E8E4FF" />
+    </svg>
+  </div>
+  <div>
+    <p style={{ fontSize: 13, fontWeight: 500, color: "#E8E4FF", margin: 0 }}>Vivid</p>
+    <p style={{ fontSize: 11, color: "#8B7ED4", margin: 0 }}>VividDev AI Assistant</p>
+  </div>
+  <div style={{ display: "flex", alignItems: "center", gap: 8, marginLeft: "auto" }}>
+    <div style={{ width: 8, height: 8, borderRadius: "50%", background: "#4ADE80" }} />
+    <button
+      onClick={() => setOpen(false)}
+      style={{ background: "none", border: "none", cursor: "pointer", padding: 4, display: "flex", alignItems: "center", justifyContent: "center" }}
+    >
+      <IconX size={18} color="#E8E4FF" />
+    </button>
+  </div>
+</div>
 
           {/* Messages */}
           <div style={{ flex: 1, overflowY: "auto", padding: "16px 14px", display: "flex", flexDirection: "column", gap: 10, minHeight: 0, maxHeight: 540 }}>
